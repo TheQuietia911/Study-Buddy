@@ -1,0 +1,2 @@
+# Study-Buddy
+Studying Tracker
